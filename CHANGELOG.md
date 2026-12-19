@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.16] - 2026-12-19
+
+### Changed
+
+- Published from the GitHub organisation `meddleware-hq`: the repository moved, so the release signature, provenance and registry namespace follow. No code change.
+
 ## [0.1.15] - 2026-12-11
 
 - `GET /api/openapi.json` serves an embedded OpenAPI 3.1 description of `/api/status` and `/healthz` (FU-0187). A test keeps the document in step with the routes and the health states the code defines.
