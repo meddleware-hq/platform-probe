@@ -38,8 +38,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/meddleware-org/platform-probe/internal/checks"
-	"github.com/meddleware-org/platform-probe/internal/config"
+	"github.com/meddleware-hq/platform-probe/internal/checks"
+	"github.com/meddleware-hq/platform-probe/internal/config"
 )
 
 // version is the build version, overridden at link time via

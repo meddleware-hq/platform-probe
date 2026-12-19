@@ -44,9 +44,9 @@ FROM scratch
 ARG VERSION=dev
 ARG VENDOR="Meddleware"
 ARG DESCRIPTION="Server-side, cached, capability-grouped platform health probe for the Meddleware platform."
-ARG SOURCE_URL="https://github.com/meddleware-org/platform-probe"
-ARG DOCUMENTATION_URL="https://github.com/meddleware-org/platform-probe#readme"
-ARG IMAGE_URL="https://quay.io/meddleware-org/platform-probe"
+ARG SOURCE_URL="https://github.com/meddleware-hq/platform-probe"
+ARG DOCUMENTATION_URL="https://github.com/meddleware-hq/platform-probe#readme"
+ARG IMAGE_URL="https://quay.io/meddleware/platform-probe"
 
 LABEL org.opencontainers.image.title="platform-probe" \
       org.opencontainers.image.description="${DESCRIPTION}" \

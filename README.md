@@ -114,8 +114,8 @@ Images are multi-arch, carry an SBOM + SLSA provenance, and are signed with keyl
 ```bash
 cosign verify \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
-  --certificate-identity-regexp '^https://github\.com/meddleware-org/platform-probe/\.github/workflows/docker-publish\.yml@refs/tags/v.*$' \
-  quay.io/meddleware-org/platform-probe:<tag>
+  --certificate-identity-regexp '^https://github\.com/meddleware-hq/platform-probe/\.github/workflows/docker-publish\.yml@refs/tags/v.*$' \
+  quay.io/meddleware/platform-probe:<tag>
 ```
 
 ## Building
@@ -124,7 +124,7 @@ cosign verify \
 go build -o platform-probe ./cmd/server     # local binary
 go test -race ./...                          # tests
 docker build --build-arg VERSION=v0.1.0 \
-  -t quay.io/meddleware-org/platform-probe:v0.1.0 .
+  -t quay.io/meddleware/platform-probe:v0.1.0 .
 ```
 
 The builder stage runs on the build host and cross-compiles for `--platform`, so a multi-platform build needs no

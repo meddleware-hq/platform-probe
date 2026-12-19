@@ -7,7 +7,7 @@ This policy covers security issues in:
 - The Go binary (`cmd/server`, `internal/*`) — information disclosure,
   request handling, or similar
 - The container image build (`Dockerfile`)
-- The published images at `quay.io/meddleware-org/platform-probe` and
+- The published images at `quay.io/meddleware/platform-probe` and
   `docker.io/meddleware/platform-probe`
 
 It does not cover the services being probed (report those to their own projects),

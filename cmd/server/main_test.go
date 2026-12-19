@@ -16,7 +16,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/meddleware-org/platform-probe/internal/checks"
+	"github.com/meddleware-hq/platform-probe/internal/checks"
 )
 
 // TestHandlerSecurityHeaders checks every response (200, 204, 404 and 405 alike) carries the five JSON-API security headers.

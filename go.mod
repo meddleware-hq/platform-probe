@@ -1,4 +1,4 @@
-module github.com/meddleware-org/platform-probe
+module github.com/meddleware-hq/platform-probe
 
 go 1.26.6
 

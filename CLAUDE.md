@@ -75,7 +75,7 @@ CONTRIBUTING.md               how to build, test and propose a change
 go build ./... && go vet ./... && go test -race ./...
 PROBE_INTERVAL=15s PORT=8080 go run ./cmd/server
 curl -s localhost:8080/api/status | jq .
-docker build --build-arg VERSION=v0.1.0 -t quay.io/meddleware-org/platform-probe:v0.1.0 .
+docker build --build-arg VERSION=v0.1.0 -t quay.io/meddleware/platform-probe:v0.1.0 .
 ```
 
 ## Adding or changing a check
